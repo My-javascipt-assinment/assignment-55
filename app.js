@@ -615,68 +615,155 @@ if else
 
 
 
-/*==================================== Question No 1 =========================================
-
+/*==================================== Question No 42 =========================================
+localstorage
 ======================================= Answer =====================================*/
 
 
+// this function runs when the page loads
+// window.onload = function(){let savedName = localStorage.getItem('username');
+//     if(savedName){document.getElementById('greeting').textContent = `welcomebak,${savedName}`;
+// document.getElementById('nameInput').value = savedName;}
+// }
+
+// this function is used for save name in local storage
+// function saveName(){let name = document.getElementById('nameInput').value;
+//     if(name.trim()=== ''){alert('plz enter your name');
+//         return;
+//     }
+//     localStorage.setItem('username',name);
+//     document.getElementById('greeting').textContent = `welcome back, ${name}`;
+//     alert('Name saved!')
+// }
+// this function is used for remove name from local storage
+// function clearName(){localStorage.removeItem('username');
+//     document.getElementById('greeting').textContent = 'welcome';
+//     document.getElementById('nameInput').value = '';
+//     alert('name removed')
+// }
 
 
 
-/*==================================== Question No 1 =========================================
-https://themewagon.com/themes/free-bootstrap-4-html5-web-developer-portfolio-website-template-satner/
-======================================= Answer =====================================*//*==================================== Question No 1 =========================================
+/*==================================== Question No 43 =========================================
+todo list
+======================================= Answer =====================================*/
+// function saveData(){let get = document.getElementById('input').value;
+//     if(get == ''){alert('plz enter data');
+//         return
+//     }
+//     let getFromLocalStorage = localStorage.getItem('data');
+//     if(getFromLocalStorage === null){getFromLocalStorage = []}
+//     else{getFromLocalStorage = JSON.parse(getFromLocalStorage)}
+//     getFromLocalStorage.push(get);
+//     getFromLocalStorage = JSON.stringify(getFromLocalStorage);
+//     localStorage.setItem('data',getFromLocalStorage);
+//     document.getElementById('input').value = '';
+//     document.getElementById('input').focus();
+//     let getData = localStorage.getItem('data');
+   
+//     show()
+// }
+// function show(){let result = document.getElementById('ul');
+//     let getList = localStorage.getItem('data');
+//     getList = JSON.parse(getList);
+//     result.innerHTML = '';
+//     for(let i = 0; i < getList.length;i++){
+//         let li = document.createElement('li');
+//         let liContent = document.createTextNode(getList[i]);
+//         li.appendChild(liContent);
+//         result.appendChild(li);
+//         let btn = document.createElement('button');
+//         let btnContent = document.createTextNode('Delete');
+//         btn.appendChild(btnContent);
+//         result.appendChild(btn);
+//         btn.setAttribute('onclick',`deleting(${i})`);
+//         let editBtn = document.createElement('button');
+//         let editBtnContent = document.createTextNode('Edit');
+//         editBtn.appendChild(editBtnContent); 
+//         result.appendChild(editBtn)
+//     }
+// }
+ 
+// function deleting(index){let get = localStorage.getItem('data');
+//     get = JSON.parse(get);
+//     get.splice(index,1);
+//     get = JSON.stringify(get);
+//     localStorage.setItem('data',get);
+//     show()
+// }
 
+// function edit(index){}
+/*==================================== Question No 44 =========================================
+repeat
+======================================= Answer =====================================*/
+// 38301*********1 / 38301-3487640-1
+// let str = "38301-3487640-1";
+// let partOne = str.slice(0,5);
+// console.log(partOne);
+// let part2 = str.slice(5,14);
+// console.log(part2);
+// let part3 = str.slice(-1);
+// console.log(part3);
+// let pattern = "*".repeat(9);
+// console.log(pattern);
+// let final = partOne + pattern + part3;
+// console.log(final)
+
+
+/*==================================== Question No 45 =========================================
+attribute
+======================================= Answer =====================================*/
+// let img = document.getElementById('img');
+// console.log(img);
+// console.log(img.hasAttribute('src'));
+// console.log(img.getAttribute('src'));
+// img.setAttribute('lenght','200px');
+// console.log(img)
+
+
+/*==================================== Question No 46 =========================================
+recursive function
+======================================= Answer =====================================*/
+// function countdown(n) {
+//   if (n === 0) {   // base case (stop condition)
+//     console.log("Done!");
+//     return;
+//   }
+//   console.log(n);
+//   countdown(n - 1); // recursive call
+// }
+
+// countdown(5);
+
+
+
+
+
+/*==================================== Question No 47 =========================================
+Count Up
+
+Write a recursive function that prints numbers from 1 up to N.
+👉 Example: countup(5) →
+
+1
+2
+3
+4
+5
 ======================================= Answer =====================================*/
 
+// function countUp(n,current = 1){if(current > n){return}
+// console.log(current);
+// countUp(n, current + 1)}
+// countUp(8)
 
 
 
+/*==================================== Question No 48 =========================================
+Reverse a String
 
-/*==================================== Question No 1 =========================================
-
-======================================= Answer =====================================*/
-
-
-
-
-
-/*==================================== Question No 1 =========================================
-
-======================================= Answer =====================================*/
-
-
-
-
-
-/*==================================== Question No 1 =========================================
-
-======================================= Answer =====================================*/
-
-
-
-
-/*==================================== Question No 1 =========================================
-
-======================================= Answer =====================================*/
-
-
-
-
-
-
-/*==================================== Question No 1 =========================================
-
-======================================= Answer =====================================*/
-
-
-
-
-
-
-
-/*==================================== Question No 1 =========================================
-
+Write a recursive function that reverses a string.
+👉 Example: reverse("cat") → "tac"
 ======================================= Answer =====================================*/
 
 
